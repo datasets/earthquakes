@@ -1,7 +1,7 @@
 {
   "name": "earthquakes",
   "title": "Major Earthquakes Since 1900: Every Magnitude 6+ Quake",
-  "description": "The world has about 13 earthquakes of magnitude 7 or more a year, and that rate has not risen since 1900: more quakes are recorded today only because more small ones are detected. Every magnitude 6+ earthquake since 1900, about 14,500 in all, with time, place, depth and magnitude, and counts per year, from the US Geological Survey's earthquake catalogue. Updated weekly.",
+  "description": "The world has about 13 or 14 earthquakes of magnitude 7 or more a year, and that rate has not risen since 1900: more quakes are recorded today only because more small ones are detected. Every magnitude 6+ earthquake since 1900, about 15,000 in all, with time, place, depth and magnitude, and counts per year, from the US Geological Survey's earthquake catalogue. Updated weekly.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -18,9 +18,9 @@
   ],
   "licenses": [
     {
-      "name": "US-PD",
-      "title": "USGS: \"USGS-authored or produced data and information are considered to be in the U.S. Public Domain\". Events before the 1970s come mainly from the ISC-GEM catalogue, which USGS includes in its catalogue; credit ISC-GEM for them.",
-      "path": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+      "name": "CC-BY-SA-4.0",
+      "title": "CC BY-SA 4.0 for the whole compilation, because events before the 1970s come mainly from the ISC-GEM Global Instrumental Earthquake Catalogue (Copyright International Seismological Centre and GEM Foundation, CC BY-SA 3.0 unported, which allows adaptations under later versions). USGS-produced events are in the US public domain. Credit USGS and ISC-GEM (doi:10.31905/D808B825).",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   ],
   "sources": [
@@ -29,8 +29,8 @@
       "path": "https://earthquake.usgs.gov/fdsnws/event/1/"
     },
     {
-      "title": "ISC-GEM Global Instrumental Earthquake Catalogue (International Seismological Centre), the main source of ComCat's events before the 1970s",
-      "path": "https://www.isc.ac.uk/iscgem/"
+      "title": "ISC-GEM Global Instrumental Earthquake Catalogue (International Seismological Centre and GEM Foundation), the main source of ComCat's events before the 1970s, doi:10.31905/D808B825",
+      "path": "https://isc.ac.uk/iscgem/download.php"
     }
   ],
   "upkeep": {
@@ -42,7 +42,7 @@
         "earthquake-list": {
           "key": "id",
           "dateField": "time",
-          "minRows": 14000
+          "minRows": 14500
         },
         "earthquakes-per-year": {
           "key": "year",
@@ -69,17 +69,17 @@
           {
             "name": "magnitude_6_plus",
             "type": "integer",
-            "description": "Earthquakes of magnitude 6 or more (not complete in the early decades, when many were not recorded)."
+            "description": "Earthquakes of magnitude 6 or more, on magnitudes rounded to one decimal (not complete in the early decades, when many were not recorded)."
           },
           {
             "name": "magnitude_7_plus",
             "type": "integer",
-            "description": "Earthquakes of magnitude 7 or more."
+            "description": "Earthquakes of magnitude 7 or more, on magnitudes rounded to one decimal."
           },
           {
             "name": "magnitude_8_plus",
             "type": "integer",
-            "description": "Earthquakes of magnitude 8 or more."
+            "description": "Earthquakes of magnitude 8 or more, on magnitudes rounded to one decimal."
           },
           {
             "name": "complete_year",
@@ -134,12 +134,17 @@
           {
             "name": "depth_km",
             "type": "number",
-            "description": "Depth of the rupture's start, km (blank where unknown)."
+            "description": "Hypocentre depth in the catalogue, km (many early depths are fixed defaults such as 10, 15 or 35; blank where unknown)."
           },
           {
             "name": "magnitude",
             "type": "number",
-            "description": "Preferred magnitude (mostly moment magnitude)."
+            "description": "Preferred magnitude as USGS gives it (two decimals for most events before 1973, one after; mostly moment magnitude, for early events often converted from other scales)."
+          },
+          {
+            "name": "magnitude_rounded",
+            "type": "number",
+            "description": "Magnitude rounded half up to one decimal, used for the counts and the magnitude 6 cut-off."
           },
           {
             "name": "magnitude_type",
@@ -154,7 +159,7 @@
           {
             "name": "status",
             "type": "string",
-            "description": "reviewed (by a seismologist) or automatic."
+            "description": "USGS review status: reviewed, or automatic (here only a few historic entries from 1922-1965, including Chile 1960 and Alaska 1964)."
           }
         ],
         "primaryKey": [
@@ -166,8 +171,8 @@
   "views": [
     {
       "name": "m7-per-year",
-      "title": "The world has about 13 magnitude-7 earthquakes a year, as it did in 1900",
-      "description": "Earthquakes of magnitude 7 or more each year, 1900 to date (the current year so far). The dashed line is the 1900-2025 average, 12.8.",
+      "title": "The world has about 13 or 14 magnitude-7 earthquakes a year, as it did in 1900",
+      "description": "Earthquakes of magnitude 7 or more each year, 1900 to date (the current year so far). The dashed line is the 1900-2025 average, 13.5. Magnitudes are rounded to one decimal.",
       "resourceName": "earthquakes-per-year",
       "specType": "plot",
       "spec": {
@@ -190,7 +195,7 @@
             "type": "ruleY",
             "staticData": [
               {
-                "v": 12.8
+                "v": 13.5
               }
             ],
             "y": "v",

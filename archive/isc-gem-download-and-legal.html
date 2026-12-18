@@ -1,0 +1,666 @@
+<style xmlns="http://www.w3.org/1999/html" xmlns="http://www.w3.org/1999/html">
+    .button {
+        display: inline-block;
+        white-space: nowrap;
+        background-color: #ccc;
+        background-image: linear-gradient(top, #eee, #ccc);
+        filter: progid:DXImageTransform.Microsoft.gradient(startColorStr='#eeeeee', EndColorStr='#cccccc');
+        border: 1px solid #777;
+        padding: 0 1.5em;
+        margin: 0.5em;
+        font: bold 1em/2em Arial, Helvetica;
+        text-decoration: none;
+        color: #333;
+        text-shadow: 0 1px 0 rgba(255, 255, 255, .8);
+        border-radius: .2em;
+        box-shadow: 0 0 1px 1px rgba(255, 255, 255, .8) inset, 0 1px 0 rgba(0, 0, 0, .3);
+    }
+
+    .button:hover {
+        background-color: #ddd;
+        background-image: linear-gradient(top, #fafafa, #ddd);
+        filter: progid:DXImageTransform.Microsoft.gradient(startColorStr='#fafafa', EndColorStr='#dddddd');
+    }
+
+    .button:active {
+        box-shadow: 0 0 4px 2px rgba(0, 0, 0, .3) inset;
+        position: relative;
+        top: 1px;
+    }
+
+    .button:focus {
+        outline: 0;
+        background: #fafafa;
+    }
+
+    .button:before {
+        background: #ccc;
+        background: rgba(0, 0, 0, .1);
+        float: left;
+        width: 1em;
+        text-align: center;
+        font-size: 1.5em;
+        margin: 0 1em 0 -1em;
+        padding: 0 .2em;
+        box-shadow: 1px 0 0 rgba(0, 0, 0, .5), 2px 0 0 rgba(255, 255, 255, .5);
+        border-radius: .15em 0 0 .15em;
+        pointer-events: none;
+    }
+
+    /* Hexadecimal entities for the icons */
+    .email:before {
+        content: "\2709";
+    }
+
+    .add:before {
+        content: "\271A";
+    }
+
+    .edit:before {
+        content: "\270E";
+    }
+
+    .delete:before {
+        content: "\2718";
+    }
+
+    .save:before {
+        content: "\2714";
+    }
+
+    .like:before {
+        content: "\2764";
+    }
+
+    .next:before {
+        content: "\279C";
+    }
+
+    .star:before {
+        content: "\2605";
+    }
+
+    .spark:before {
+        content: "\2737";
+    }
+
+    .play:before {
+        content: "\25B6";
+    }
+</style>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <meta name="viewport" content="initial-scale=1.0, user-scalable=no"/>
+    <title>Download and Legal</title>
+    <link rel="icon" href="/images/favicon.ico" type="image/ico"/>
+<!--    <link rel="stylesheet" type="text/css" href="/css/iscschema.css">-->
+<!-- Borrowing from the Members page: -->
+    <link rel="stylesheet" type="text/css" href="/css/iscschema-reps2.css">
+</head>
+<body>
+<div id="container">
+
+ <!-- Google analytics -->
+<div id="header">
+    <div id="isclogo">
+        <a href="/"><img src=/images/agencies/isc.png></a>
+    </div>
+    <div id="links">
+        <a href="https://www.facebook.com/pages/International-Seismological-Centre/839614326121909" target="_blank"
+           id="facebook"></a>
+<!--    <a href="https://twitter.com/ISCseism" target="_blank" id="twitter"></a>-->
+        <a href="https://bsky.app/profile/iscseism.bsky.social" target="_blank" id="bluesky" style="padding-left: 0px;"><img src=/images/Bluesky_butterfly-logo.svg.png height="20" style="margin-top: -6px; position: relative; top: 5px;"></a>
+<!--        <sub><a href="https://bsky.app/profile/iscseism.bsky.social" target="_blank" id="bluesky"><img src=/images/bluesky_icon.png width="20"></a></sub>-->
+        <a href="/">Home</a>
+        <a href="/about/">About ISC</a>
+        <a href="/about/staff/">Staff</a>
+        <a href="/contact/">Contact us</a>
+        <a href="/sitemap/">Site Map</a>
+    </div>
+    <div>
+        <ul id="sitenav">
+            <li><a href="/index.php"><span style="color: #E00000">About ISC</span></a>
+                <ul>
+                    <li><a href="/about/">About</a>
+                        <ul>
+<!--                            <li><a href="/about/statutes/">Working statutes</a></li>-->
+			    <li><a href="/about/constitution/">Constitution and Bye-laws</a></li>
+                            <li><a>Policies</a>
+                                <ul>
+                                    <li><a href="/include/ISC-DMP_approved-by-GC2023.pdf">Data Management Policy</a></li>
+<!--				    <li><a href="/include/ISC_DCP_for-GC-vote.pdf">Data Collection Policy</a></li>-->
+                                    <li><a href="/include/ISC_DCP_for-GC-voted-in.pdf">Data Collection Policy</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="/about/history/">Early History</a></li>
+                            <li style="line-height:120%;  padding: 0px 0px 15px 0px;"><a href="/about/govcouncil/">Governing
+                                    Council & Executive Committee</a></li>
+                            <li><a href="/about/staff/">Staff</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/members/">Members</a></li>
+                    <li><a href="/sponsors/">Sponsors</a></li>
+                    <li><a href="/projects/">Projects</a>
+                        <!-- Removing this dropdown box now.
+                        <ul>
+                            <li><a href="/iscgem/advancement.php">ISC-GEM Advancement</a></li>
+                            <li><a href="/projects/rebuild/">Rebuild of the ISC Bulletin</a></li>
+                            <li><a href="/projects/#ctbto">CTBTO link</a></li>
+                            <li><a href="/projects/focalmechs/">ISC Focal Mechanisms</a></li>
+                            <li><a href="/SKS/">SKS Splitting</a></li>
+                            <li><a href="/projects/bibliography/">Bibliography of Seismology</a></li>
+
+                        </ul>
+                        -->
+                    </li>
+                    <li><a href="/ISC_sessions/">ISC Scientific Sessions</a>
+                    </li>
+<!--                    <li><a href="/sales/">Sales</a></li>-->
+                    <li><a href="/contact/">Visiting the ISC</a></li>
+                    <li><a href="/docs/">Documents</a>
+                        <ul>
+                            <li><a href="/docs/newsletters/">ISC newsletters</a></li>
+                            <li><a href="/docs/dirreport/">Director's reports</a></li>
+                            <li><a href="/docs/development/">Development plans</a></li>
+                            <li><a href="/docs/papers/">Papers and presentations</a></li>
+                            <li><a href="/iscbulletin/summary/">Summaries of the Bulletin</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/citations/">Citing the ISC</a></li>
+                </ul>
+            </li>
+
+            <!-- <li></li> -->
+            <li><a href="/products"><span style="color: #E00000">ISC Products</span></a>
+                <ul>
+                    <li><a href="/iscbulletin/">ISC Bulletin</a></li>
+                    <li><a href="/iscgem/">ISC-GEM Catalogue</a></li>
+                    <li><a href="/isc-ehb/">ISC-EHB Bulletin</a></li>
+                    <li><a href="/registries/">Station Registry</a></li>
+                    <li><a href="/gtevents/">IASPEI GT</a></li>
+                    <li><a href="/event_bibliography/overview.php">Event Bibliography</a></li>
+                    <li><a href="/projects/seismocontacts/">Seismological Contacts</a></li>
+                    <li><a href="/dataset_repository/">Dataset Repository</a>
+                    <li><a href="/printedStnBulletins/">Printed Station Bulletins</a></li>
+                    <li><a href="/projects/ctbtolink">CTBTO link</a></li>
+
+                </ul>
+            </li>
+            <!-- <li></li> -->
+
+            <li><a href="/iscbulletin/">ISC Bulletin</a>
+                <ul>
+                    <li><a href="/iscbulletin/">About</a></li>
+                    <li><a href="/iscbulletin/search/">Search the ISC Bulletin</a>
+                        <ul>
+                            <li><a href="/iscbulletin/search/bulletin/">Bulletin search</a></li>
+                            <li><a href="/fdsnws/event/1/">ISC FDSN Event WS</a></li>
+                            <li><a href="/iscbulletin/search/catalogue/">Event catalogue</a></li>
+                            <li><a href="/iscbulletin/search/arrivals/">Arrivals</a></li>
+                            <li><a href="/iscbulletin/search/fmechanisms/">Focal mechanisms</a></li>
+                            <li><a href="/iscbulletin/search/webservices/">Web services</a></li>
+
+                        </ul>
+                    </li>
+                    <li><a href="/iscbulletin/summary/">Summary of the Bulletin</a></li>
+                    <li><a href="/iscbulletin/review/">Review procedure</a></li>
+                    <li><a href="/iscbulletin/iscloc/">ISC locator</a></li>
+		    <li><a href="/standards/">Standards & formats</a>
+<!-- Re-adding in the below comments, to remove this from the expanding menu (this change had been overwritten by an older copy from the Test-server....)-->
+<!-- Removing this expanding menu from the header - March 2025. -->
+<!--                        <ul>
+                            <li><a href="/standards/phases/">IASPEI phase list</a>
+                            <li style=line-height:120%;><a href="/standards/magnitudes/">IASPEI magnitude
+                                    determination</a>
+                            <li><a href="/standards/isf/">IASPEI Seismic Format</a>
+                            <li>-->
+<!--                                <a href="http://bib.telegrafenberg.de/publizieren/vertrieb/nmsop/"
+                                   target="_blank">IASPEI Observatory Manual (NMSOP-2) </a>
+                            <li>-->
+<!--                                <a href="http://bib.telegrafenberg.de/publizieren/vertrieb/nmsop/nmsop-2002/"
+                                   target="_blank">IASPEI Observatory Manual (NMSOP)</a>
+
+
+                        </ul>-->
+                    </li>
+                    <li><a href="/standards/datacollection/">Data collection</a>
+                        <ul>
+                            <li><a href="/standards/datacollection/index.php">Principles</a>
+                            <li><a href="/standards/datacollection/schedule.php">Schedule</a>
+                        </ul>
+                    </li>
+                    <li><a href="/iscbulletin/agencies/">Contributing agencies</a></li>
+                    <li><a href="/iscbulletin/collected/">Collected data</a>
+                        <ul>
+                            <li><a href="/iscbulletin/collected/reports/">Reports</a></li>
+                            <li><a href="/iscbulletin/collected/readings/">Readings</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="http://storing.ingv.it/ISS/index.html" target="_blank">Scanned ISS pages</a></li>
+                    <li><a href="/iscbulletin/citing.php">Citing</a></li>
+                </ul>
+            </li>
+
+            <!-- <li></li> -->
+
+            <li><a href="/iscgem/">ISC-GEM Catalogue</a>
+                <ul style="z-index: 1">
+                    <li><a href="/iscgem/index.php">Introduction</a></li>
+                    <li><a href="/iscgem/people.php/">People</a></li>
+                    <li><a href="/iscgem/overview.php">Catalogue Overview</a></li>
+                    <li><a href="/iscgem/download.php">Download & Legal</a></li>
+                    <li><a href="/iscgem/update_log/">Update Log</a></li>
+                    <li><a href="/iscgem/mw_bibliography.php">Mw from bibliography</a></li>
+                    <li><a href="/iscgem/">Past Work</a>
+                        <ul>
+                            <li style="line-height:120%;  padding: 0px 0px 15px 0px;"><a href="/iscgem/advancement.php">Advancement project<br>(2018-2021)</a></li>
+                            <li style="line-height:120%;  padding: 0px 0px 15px 0px;"><a href="/iscgem/work.php">Extension project<br>(2013-2017)</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/iscgem/sponsors.php">Current Sponsors</a>
+                    <li><a href="/iscgem/contact_us/">Contact Us</a></li>
+                    <li><a href="/iscgem/acknowledge.php">Acknowledgements</a></li>
+                    <li><a href="/iscgem/citing.php">Citing</a></li>
+                </ul>
+            </li>
+
+            <!-- <li></li> -->
+
+            <li><a href="/isc-ehb/">ISC-EHB Bulletin</a>
+                <ul>
+                    <li><a href="/isc-ehb/">About</a>
+                    <li><a href="/isc-ehb/search/">Data search</a>
+                        <ul>
+                            <li><a href="/isc-ehb/search/bulletin/">ISC-EHB Bulletin</a></li>
+                            <li><a href="/isc-ehb/search/catalogue/">Event catalogue</a></li>
+                            <li><a href="/isc-ehb/search/arrivals/">Event arrivals</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/isc-ehb/stations/">ISC-EHB station list</a></li>
+                    <li><a href="/isc-ehb/regions/">Maps and Cross Sections</a></li>
+                    <li><a href="/isc-ehb/contact_us/">Contact Us</a></li>
+                            <li><a href="/isc-ehb/citing.php">Citing</a></li>
+                </ul>
+            </li>
+            <!-- <li></li> -->
+
+<!-- Removing this entry from the main Header top menu - May 2025
+
+
+            <li><a href="/stations/">Stations</a>
+                <ul>
+                    <li><a href="/iscbulletin/">About</a></li>
+                    <li><a href="/stations/search/">Search</a></li>
+                    <li><a href="/stations/citing.php/">Citing</a></li>
+                </ul>
+            </li>
+
+-->
+
+            <li><a href="/printedStnBulletins/">Printed Stn Bulletins</a></li>
+            <!-- <li></li> -->
+
+
+<!-- Removing this entry from the main Header top menu - May 2025
+
+            <li style="z-index: 2; margin-left: 18px"><a href="/registries/">Int. Station Registry</a>
+                <ul>
+                    <li><a href="/registries/">About</a></li>
+                    <li><a href="/registries/search/">Station search</a></li>
+                    <li><a href="/registries/listing/">Station listings</a></li>
+                    <li><a href="/registries/registration/">Station registration</a></li>
+                    <li><a href="/registries/citing.php">Citing</a></li>
+                </ul>
+	    </li>
+-->
+	    <!-- <li></li> -->
+
+
+
+            <li style="z-index: 2; margin-left: 18px"><a href="/stations/">Stations</a>
+                <ul>
+                    <li><a href="/stations/">About</a></li>
+		    <li><a href="/stations/search/">Search</a></li>
+                    <li><a href="/registries/">Int. Station Registry</a></li>
+                    <li><a href="/stations/citing.php/">Citing</a></li>
+                </ul>
+            </li>
+
+
+
+
+
+            <li style="z-index: 1"><a href="/gtevents/">IASPEI GT</a>
+                <ul>
+                    <li><a href="/gtevents/">About</a>
+                    <li><a href="/gtevents/search/">Data search</a>
+                        <ul>
+                            <li><a href="/gtevents/search/bulletin/">GT Bulletin</a></li>
+                            <li><a href="/gtevents/search/catalogue/">Event catalogue</a></li>
+                            <li><a href="/gtevents/search/arrivals/">Event arrivals</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/gtevents/submission/">Nominate event</a></li>
+                    <li><a href="/gtevents/stations/">GT station list</a></li>
+                    <li><a href="/gtevents/update_log/">Update Log</a></li>
+                    <li><a href="/gtevents/citing.php">Citing</a></li>
+                </ul>
+            </li>
+            <!-- <li></li> -->
+
+            <li style="z-index: 1"><a href="/event_bibliography/index.php">Event Bibliography</a>
+                <ul>
+                    <li><a href="/event_bibliography/index.php">Motivation</a></li>
+                    <li><a href="/event_bibliography/overview.php">Overview</a>
+                    <li><a href="/event_bibliography/bibsearch.php">Search</a></li>
+                    <li><a href="/event_bibliography/eventindex.php">Event Index</a>
+                    <li><a href="/event_bibliography/submit.php/">Submit Article</a>
+                    <li><a href="/event_bibliography/contact.php">Contact us</a>
+                    <li><a href="/event_bibliography/plans.php">Further Plans</a>
+                    <li><a href="/event_bibliography/acknowledgements.php">Acknowledgements</a>
+                    <li><a href="/event_bibliography/citing.php">Citing</a>
+                </ul>
+            </li>
+            <!-- <li></li> -->
+            <li style="z-index: 1"><a href="/dataset_repository/">Dataset Repository</a>
+                <ul>
+                    <li><a href="/dataset_repository/index.php">About</a></li>
+                    <li><a href="/dataset_repository/recent_submissions.php">Recent Submissions</a>
+                    <li><a href="/dataset_repository/search.php">Search</a></li>
+                    <li><a href="/dataset_repository/submit_dataset.php">Submit New Dataset</a>
+                    <li><a href="/dataset_repository/contact_us.php">Contact us</a>
+                    <li><a href="/dataset_repository/acknowledgement.php">Acknowledging this Service</a>
+                </ul>
+            </li>
+            <!-- <li></li> -->
+            <li style="z-index: 1"><a href="/projects/seismocontacts/">Seismological Contacts</a></li>
+        </ul>
+    </div>
+
+</div>
+
+<!--    <div id="maingeneral">-->
+<div id="maingeneral">
+    <!-- <div id="content">
+        <div id="rightinner"> 
+    
+    </div> -->
+    <div id=content>
+        <div id="leftinner">
+    <ul id="sidemenu">
+        <li class="head">ISC-GEM Catalogue</li>
+        <li><a href="/iscgem/index.php">Introduction</a></li>
+        <li><a href="/iscgem/people.php/">People</a></li>
+        <li><a href="/iscgem/overview.php">Catalogue Overview</a></li>
+        <li><a href="/iscgem/download.php">Download & Legal</a></li>
+        <li><a href="/iscgem/update_log/">Update Log</a></li>
+        <li><a href="/iscgem/mw_bibliography.php">Mw from bibliography</a></li>
+<!--	<li><a href="/iscgem/">Further Work</a>-->
+        <li><a href="/iscgem/">Past Work</a>
+            <ul>
+                <li><a href="/iscgem/advancement.php">Advancement Project<br>(2018-2021)</a></li>
+                <li><a href="/iscgem/work.php">Extension Project<br>(2013-2017)</a></li>
+            </ul>
+        </li>
+        <li><a href="/iscgem/sponsors.php">Current Sponsors</a></li>
+        <li><a href="/iscgem/contact_us/">Contact Us</a></li>
+	<li><a href="/iscgem/acknowledge.php">Acknowledgements</a></li>
+        <li><a href="/iscgem/citing.php">Citing</a></li>
+
+    </ul>
+</div>
+        <div id="rightinner" style="width: 710px"> 
+        <div id=lefttitle><h3>Download and Legal</h3></div>
+            <table>
+                <tr valign=top>
+                    <td style="width:49%; padding-left:10px;">
+                        <!-- <div id=lefttitle><center><h3>Download and Legal</h3></center></div>  -->
+                        <!--</div>-->
+                        <p><a href="http://doi.org/10.31905/D808B825">http://doi.org/10.31905/D808B825</a></p>
+                        <p>
+                            The ISC-GEM Global Instrumental Earthquake Catalogue, Version 13.0, dated 21st October 2026 can be
+                            downloaded from this page.
+                        </p>
+                        <p>
+                            The Catalogue is protected by the Copyright (C) 2026 International Seismological Centre and  GEM Foundation. You may use this work under the terms of the CC-BY-SA 3.0 (unported)
+                        </p>
+                        <p>
+                            <a href="http://creativecommons.org/licenses/by-sa/3.0/">[http://creativecommons.org/licenses/by-sa/3.0/]</a>
+                        </p>
+                        <p>
+                            THE WORK IS PROTECTED BY COPYRIGHT AND/OR OTHER APPLICABLE LAW. INSOFAR AS THIS WORK IS PROTECTED BY
+                            LAWS THAT NEIGHBOUR OR ARE SIMILARLY RELATED TO COPYRIGHT, SUCH AS DATABASE RIGHTS AS INTRODUCED IN
+                            EUROPE BY THE DIRECTIVE 96/9/EC, YOU ALSO MAY USE THIS WORK UNDER THE TERMS OF CC-BY-SA 3.0
+                            (unported).
+                        </p>
+                        <p>
+                            <a href="http://creativecommons.org/licenses/by-sa/3.0/">[http://creativecommons.org/licenses/by-sa/3.0/]</a>
+                        </p>
+                        <p>
+                            ANY USE OF THE WORK OTHER THAN AS AUTHORIZED UNDER THIS LICENSE OR DIRECTLY ALLOWED BY THE
+                            APPLICABLE
+                            LAW IS PROHIBITED
+                        </p>
+                        <!--                <p>
+                            If you have any questions or if you wish to seek permission to use this data beyond what is offered
+                            by CC-BY-SA 3.0 (unported), please contact the GEM Foundation at:
+                            <a href="mailto:licensing@globalquakemodel.org">licensing<img src="images/at.jpg"
+                                                                                            height="13"></img>globalquakemodel.org</a>
+                        </p>-->
+
+                        <!--                <p>
+                            More information on licensing:
+                            <a href="http://www.globalquakemodel.org/licensing">http://www.globalquakemodel.org/licensing</a>
+                        </p>-->
+
+                        <br>
+
+                        <p>
+                            The Catalogue is presented in the csv format as a combination of the:
+                        </p>
+
+                        <ul>
+                            <li>main catalogue,</li>
+                            <li>supplementary catalogue,</li>
+                            <li>kmz-file to be used with Google Earth.</li>
+                        </ul>
+                        <p style="padding-left: 80px;">
+                            <a href="request_catalogue.php" target="_blank">Download</a>
+                            <br>
+                        </p>
+
+                        <p>
+                            The supplementary catalogue contains those earthquakes that are believed to be large enough yet
+                            either their location or magnitude or both are highly uncertain due to lack or contradiction in
+                            available arrival time or amplitude and period data.
+                        </p>
+
+                        <!--                <p>
+                            Forthcoming release of associated arrival time and amplitude data is discussed in
+                            <a href="/iscgem/advancement.php">Advancement Project.</a>
+                        </p>-->
+
+                        <br/>
+
+                    </td>
+                    <br>
+                    <td style="width:2%"></td>
+                    <td style="width:49%">
+                        <table align=center>
+                            <tr>
+                                <td align="center">
+<!--		    <p style="width:80%; margin-left:-20%">Our work on the ISC-GEM catalogue continues with support of all ISC Members (incl. NSF Award 2414178) and the following Sponsors:</p>-->
+                                    <p style="width:80%; margin-left:0%">Our work on the ISC-GEM catalogue was supported by all ISC Members (incl. NSF Award 2414178) and the following Sponsors: </p>
+                                </td>
+                            </tr>
+                            <td align="left"><!--  This section contains the 4x Sponsors :
+
+<table style="">
+    <tr>
+        <td  colspan="2" align="left">
+            <a href="http://www.fm.com/" target="_blank" rel="noopener noreferrer"><img src="/sponsors/images/FM_Logo_Primary_pos_rgb.png" width="125"/></a>
+
+        </td>
+
+
+
+        <td colspan="2" align="left" style="padding: 0vw 1vw 0vw 1.2vw">
+            <a href="http://earthquake.usgs.gov/" target="_blank" rel="noopener noreferrer"><img src="/sponsors/images/USGS.jpg" width="160"/></a>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="left" style="padding-top:30px">
+            <a href="http://www.lighthillrisknetwork.org/" target="_blank" rel="noopener noreferrer"><img src="/sponsors/images/Lighthill.jpg" width="200"/></a>
+
+        </td>
+
+
+        <td colspan="2" align="left" style="padding:60px 60px 0px 60px">
+            <a href="http://www.axaxl.com/" target="_blank" rel="noopener noreferrer"><img src="/sponsors/images/axa_solid_rgb.png" width="100"/></a>
+        </td>
+    </tr>
+
+End of "older sponsor list" section. -->
+
+
+<table align="center" style="">
+    <tr>
+
+
+        <td colspan="2" align="left" style="padding-top:30px">
+            <a href="http://www.lighthillrisknetwork.org/" target="_blank" rel="noopener noreferrer"><img src="/sponsors/images/Lighthill.jpg" width="200"/></a>
+
+        </td>
+
+</tr>
+
+<tr>
+
+	<td colspan="2" align="left" style="padding: 0vw 1vw 0vw 1.2vw">
+            <a href="http://earthquake.usgs.gov/" target="_blank" rel="noopener noreferrer"><img src="/sponsors/images/USGS.jpg" width="160"/></a>
+        </td>
+
+    </tr>
+
+
+<!--
+    <tr>
+        <td colspan="2" align="left"></td>
+
+        <td colspan="2" align="left">
+
+        </td>
+    </tr>
+
+-->
+
+<!--    </tr>-->
+<!--    <tr> -->
+<!--        <td colspan="2" align="center" style="padding-right: 0.8vw">
+            <a href="https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=6186" target="_blank" rel="noopener noreferrer"><img src="/sponsors/images/NSF.png" width="105"/></a>
+        </td> -->
+
+
+
+<!--        <td colspan="2" align="center" style="padding-right: 0.8vw">
+            <a href="http://www.seismo.ethz.ch/en/home/" target="_blank" rel="noopener noreferrer"><img src="/sponsors/images/zur.png" width="220"/></a>
+        </td> -->
+
+
+
+
+<!--        <td colspan="2" align="center" style="padding-left: 0.2vw">
+            <a href="https://www.seismologie.bgr.de" target="_blank" rel="noopener noreferrer"><img src="/sponsors/images/bgr.png" width="150"/></a>
+        </td>
+    </tr> -->
+
+
+
+<!--    <tr>
+        <td colspan="6" align="center" style="padding: 0.8vw 2.5vw 0.4vw 0">
+            <a href="http://www.willis.com/willisresearchnetwork/"><img src="/sponsors/images/wtw.png" width="450"/></a>
+        </td>
+    </tr>-->
+
+<!-- Note Colspan=3, plus left / right Align values were present. -->
+
+
+
+  <!--      <td colspan="2" align="left" style="padding-left: 0.2vw">
+            
+        </td>
+-->
+
+<!--        <td colspan="2" align="right" style="padding-left: 0.2vw">-->
+<!-- This section adds the AXA dates :        <td colspan="3" align="center">
+
+            <pre>02/2022 - 01/2026</pre>
+        </td>
+    </tr>
+-->
+
+
+
+</table>
+</td>
+                            
+                        </table>
+                        <br><br><br><br>
+                        
+                        </div>
+                        <div style="background-color: hsla(0, 90%, 44%, .9); width:90%; outline-style:solid; margin:10px; text-align: center; padding:10px;">
+<!--			    <p style="color:white; font-size: larger">GEM Foundation have NOT supported the ISC's work since 2015</p>-->
+                            <p style="color:white; font-size: larger">During 2010-2015 GEM Foundation co-funded the initial work on the catalogue, however NO further contribution has been received since.</p>
+
+                        </div>
+                        <br>
+                        <div style="background-color:lightgreen; width:90%; outline-style:solid; margin:10px; text-align: center; padding:10px;">
+			    <p style="font-size: larger">Working for a commercial organization?
+<br>
+                                                         Please see if your company can support the work of the ISC</p>
+                        </div>
+
+
+                    </td>
+                </tr>
+            </table> 
+        </div>    
+    </div>
+</div>
+
+<div id="footer">
+  <div id="leftHalf">
+    <a href="/">Home</a> |
+    <a href="/iscbulletin/">ISC Bulletin</a> |
+    <a href="/registries/">International Station registry</a> |
+    <a href="/gtevents/">IASPEI GT</a> |
+    <a href="/isc-ehb/">ISC-EHB Bulletin</a> |
+    <a href="/about/">About ISC</a> |
+     <a href="/members/">Members</a> |
+    <a href="/news/">News</a> |
+    <a href="/contact/">Contact us</a> |
+    <a href="/about/staff/">Staff</a> |
+    <a href="/sitemap/">Site map</a>
+    <p>
+      <br/>
+      <a href="http://www.isc.ac.uk"><img src="/images/agencies/isc.png"
+      alt="ISC" border="0"/></a>
+      The International Seismological Centre (ISC) is a Charitable Incorporated<br>
+      Organization (CIO) registered with The Charity Commission for England<br>
+      and Wales. Registered charity number: 1188971.
+      <br/>
+      <br/>
+<!--       &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  <a href="mailto:admin@isc.ac.uk"><i>Email questions, comments or changes related to this page.</i></a>-->
+       &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<a href="mailto:admin@isc.ac.uk"><i>Email questions, comments or changes related to this page.</i></a>
+    </p>
+  </div>
+  <div id="rightHalf">
+    <img src="/images/ischeader400.png">
+  </div>
+</div>
+   </div>
+</body>
+</html>
