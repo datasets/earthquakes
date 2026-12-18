@@ -134,7 +134,7 @@
           {
             "name": "depth_km",
             "type": "number",
-            "description": "Hypocentre depth in the catalogue, km (many early depths are fixed defaults such as 10, 15 or 35; blank where unknown)."
+            "description": "Hypocentre depth in the catalogue, km (many early depths are fixed defaults such as 10, 15, 33 or 35; blank where unknown)."
           },
           {
             "name": "magnitude",

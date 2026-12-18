@@ -2,8 +2,8 @@ Are earthquakes getting more common? This dataset lists every earthquake of magn
 
 ## What stands out
 
-- **Big earthquakes are not becoming more frequent.** The world has had 13 or 14 earthquakes of magnitude 7 or more a year since 1900 (13.5 on average to 2025). The count varies from year to year, from 6 in 1980 to 24 in 2010, with no long-term trend: about 14 a year in 1900-1949, 12 or 13 in 1950-1999 and 15 since 2000.
-- **More small quakes are recorded, not more quakes.** The catalogue lists about 35 magnitude-6 earthquakes a year in the 1900s and about 135 in the last decade, because seismographs now pick up quakes that once went unrecorded.
+- **Big earthquakes are not becoming more frequent.** The world has had 13 or 14 earthquakes of magnitude 7 or more a year since 1900 (13.5 on average to 2025). The count varies from year to year, from 6 in 1980 to 24 in 1905, 1938 and 2010, with no long-term trend: about 14 a year in 1900-1949, 12 or 13 in 1950-1999 and 15 since 2000.
+- **More small quakes are recorded, not more quakes.** The catalogue lists about 35 earthquakes of magnitude 6 or more a year in the 1900s and about 135 in the last decade, because seismographs now pick up quakes that once went unrecorded.
 - **The largest was Chile in 1960.** The Valdivia earthquake of 22 May 1960 measured 9.5. Four more have reached 9 or more: Kamchatka 1952, Alaska 1964, Sumatra 2004 and Japan 2011. About 110 reached magnitude 8.
 
 ## Data
