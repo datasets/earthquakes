@@ -1,0 +1,212 @@
+{
+  "name": "earthquakes",
+  "title": "Major Earthquakes Since 1900: Every Magnitude 6+ Quake",
+  "description": "The world has about 13 earthquakes of magnitude 7 or more a year, and that rate has not risen since 1900: more quakes are recorded today only because more small ones are detected. Every magnitude 6+ earthquake since 1900, about 14,500 in all, with time, place, depth and magnitude, and counts per year, from the US Geological Survey's earthquake catalogue. Updated weekly.",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "earthquakes since 1900",
+    "major earthquakes list",
+    "magnitude 7 earthquakes per year",
+    "are earthquakes increasing",
+    "largest earthquakes in history",
+    "USGS earthquake catalog",
+    "ComCat",
+    "earthquake data CSV",
+    "magnitude 6 earthquakes",
+    "global earthquakes"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "USGS: \"USGS-authored or produced data and information are considered to be in the U.S. Public Domain\". Events before the 1970s come mainly from the ISC-GEM catalogue, which USGS includes in its catalogue; credit ISC-GEM for them.",
+      "path": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Geological Survey, ANSS Comprehensive Earthquake Catalog (ComCat), FDSN event web service",
+      "path": "https://earthquake.usgs.gov/fdsnws/event/1/"
+    },
+    {
+      "title": "ISC-GEM Global Instrumental Earthquake Catalogue (International Seismological Centre), the main source of ComCat's events before the 1970s",
+      "path": "https://www.isc.ac.uk/iscgem/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "weekly",
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "earthquake-list": {
+          "key": "id",
+          "dateField": "time",
+          "minRows": 14000
+        },
+        "earthquakes-per-year": {
+          "key": "year",
+          "minRows": 126
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "name": "earthquakes-per-year",
+      "path": "data/earthquakes-per-year.csv",
+      "title": "Earthquakes per year by magnitude, 1900 to date",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year (UTC)."
+          },
+          {
+            "name": "magnitude_6_plus",
+            "type": "integer",
+            "description": "Earthquakes of magnitude 6 or more (not complete in the early decades, when many were not recorded)."
+          },
+          {
+            "name": "magnitude_7_plus",
+            "type": "integer",
+            "description": "Earthquakes of magnitude 7 or more."
+          },
+          {
+            "name": "magnitude_8_plus",
+            "type": "integer",
+            "description": "Earthquakes of magnitude 8 or more."
+          },
+          {
+            "name": "complete_year",
+            "type": "boolean",
+            "description": "False for the current year."
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ]
+      }
+    },
+    {
+      "name": "earthquake-list",
+      "path": "data/earthquakes.csv",
+      "title": "Every magnitude 6+ earthquake since 1900",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "USGS event ID."
+          },
+          {
+            "name": "time",
+            "type": "datetime",
+            "description": "Origin time (UTC)."
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date (UTC)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year (UTC)."
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Epicentre latitude, decimal degrees."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Epicentre longitude, decimal degrees."
+          },
+          {
+            "name": "depth_km",
+            "type": "number",
+            "description": "Depth of the rupture's start, km (blank where unknown)."
+          },
+          {
+            "name": "magnitude",
+            "type": "number",
+            "description": "Preferred magnitude (mostly moment magnitude)."
+          },
+          {
+            "name": "magnitude_type",
+            "type": "string",
+            "description": "Magnitude scale: mw, mww, mwc, mwb (moment magnitude), ms (surface wave), mb (body wave) and others."
+          },
+          {
+            "name": "place",
+            "type": "string",
+            "description": "USGS description of the location."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "reviewed (by a seismologist) or automatic."
+          }
+        ],
+        "primaryKey": [
+          "id"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "m7-per-year",
+      "title": "The world has about 13 magnitude-7 earthquakes a year, as it did in 1900",
+      "description": "Earthquakes of magnitude 7 or more each year, 1900 to date (the current year so far). The dashed line is the 1900-2025 average, 12.8.",
+      "resourceName": "earthquakes-per-year",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 40,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            30
+          ],
+          "label": "Earthquakes of magnitude 7+"
+        },
+        "marks": [
+          {
+            "type": "ruleY",
+            "staticData": [
+              {
+                "v": 12.8
+              }
+            ],
+            "y": "v",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "magnitude_7_plus",
+            "stroke": "#111827",
+            "tip": true
+          }
+        ]
+      }
+    }
+  ]
+}
