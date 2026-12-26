@@ -172,7 +172,7 @@
     {
       "name": "m7-per-year",
       "title": "The world has about 13 or 14 magnitude-7 earthquakes a year, as it did in 1900",
-      "description": "Earthquakes of magnitude 7 or more each year, 1900 to date (the current year so far). The dashed line is the 1900-2025 average, 13.5. Magnitudes are rounded to one decimal.",
+      "description": "Earthquakes of magnitude 7 or more each year, 1900 to date; the latest year is not complete. The dashed line is the 1900-2025 average, 13.5. Magnitudes are rounded to one decimal.",
       "resourceName": "earthquakes-per-year",
       "specType": "plot",
       "spec": {
