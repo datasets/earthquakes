@@ -9,7 +9,7 @@ Are earthquakes getting more common? This dataset lists every earthquake of magn
 ## Data
 
 - `data/earthquakes-per-year.csv`: earthquakes of magnitude 6, 7 and 8 or more each year since 1900.
-- `data/earthquakes.csv`: every magnitude 6+ earthquake since 1900: USGS event ID, time (UTC), latitude, longitude, depth, magnitude, magnitude type, place and review status.
+- `data/earthquakes.csv`: every magnitude 6+ earthquake since 1900: USGS event ID, time (UTC), latitude, longitude, depth, magnitude, magnitude type, place and review status. About 330 place names have a question mark where the USGS feed has lost a letter ("Shing?, Japan" for Shingū).
 
 The current year is incomplete.
 
