@@ -1,4 +1,4 @@
-Are earthquakes getting more common? This dataset lists every earthquake of magnitude 6 or more recorded since 1900, about 15,000 of them, with time, location, depth and magnitude, and counts them by year, from the US Geological Survey's earthquake catalogue. It is updated weekly.
+One earthquake, in Chile in 1960, released about a fifth of the energy of all the big earthquakes since 1900 put together. This dataset lists every earthquake of magnitude 6 or more recorded since 1900, about 15,000 of them, with time, location, depth and magnitude, and counts them by year, from the US Geological Survey's earthquake catalogue. It is updated weekly.
 
 ## What stands out
 
