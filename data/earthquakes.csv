@@ -939,7 +939,7 @@ iscgem913262,1918-09-08T05:40:33.090Z,1918-09-08,1918,44.42,153.321,15,6.23,6.2,
 iscgemsup913280,1918-09-13T11:03:15.640Z,1918-09-13,1918,21.158,120.289,25,6.02,6.0,mw,"104 km SSW of Hengchun, Taiwan",reviewed
 iscgem913281,1918-09-14T17:04:57.590Z,1918-09-14,1918,45.224,151.124,15,6.5,6.5,mw,"254 km E of Kuril’sk, Russia",reviewed
 iscgem913286,1918-09-22T09:55:00.130Z,1918-09-22,1918,-1.457,100.09,35,6.51,6.5,mw,"63 km SSW of Padang, Indonesia",reviewed
-iscgem913295,1918-09-29T12:07:15.350Z,1918-09-29,1918,35.075,35.462,15,6.38,6.4,mw,"43 km WNW of ?ar??s, Syria",reviewed
+iscgem913295,1918-09-29T12:07:15.350Z,1918-09-29,1918,35.075,35.462,15,6.38,6.4,mw,"43 km WNW of Ţarţūs, Syria",reviewed
 iscgem913297,1918-09-30T13:34:35.070Z,1918-09-30,1918,50.951,-179.29,35,6.19,6.2,mw,"211 km WSW of Adak, Alaska",reviewed
 iscgemsup913299,1918-09-30T17:51:44.500Z,1918-09-30,1918,-23.953,171.521,35,6.55,6.6,mw,southeast of the Loyalty Islands,reviewed
 iscgemsup913300,1918-09-30T18:37:49.630Z,1918-09-30,1918,-3.585,152.606,15,6.71,6.7,mw,"83 km NE of Rabaul, Papua New Guinea",reviewed
@@ -15151,7 +15151,7 @@ us6000ucfm,2026-11-21T00:09:21.821Z,2026-11-21,2026,-10.837,-75.9419,125,6.7,6.7
 us6000ucij,2026-11-21T09:42:08.666Z,2026-11-21,2026,-7.7539,127.5256,128.67,6.8,6.8,mww,"102 km NE of Lospalos, Timor Leste",reviewed
 us6000ucvm,2026-11-23T02:40:58.268Z,2026-11-23,2026,-13.6656,172.2494,598,6.5,6.5,mww,Vanuatu region,reviewed
 us6000ud6h,2026-11-24T11:06:13.590Z,2026-11-24,2026,-17.7384,65.6899,10,6.4,6.4,mww,Mauritius - Reunion region,reviewed
-us6000ue3p,2026-11-28T13:15:07.475Z,2026-11-28,2026,53.7048,157.9928,191,6.7,6.7,mww,"62 km NNW of Yelizovo, Russia",reviewed
+us6000ue3p,2026-11-28T13:15:07.416Z,2026-11-28,2026,53.6813,157.9814,191,6.7,6.7,mww,"60 km NNW of Yelizovo, Russia",reviewed
 us6000uee5,2026-11-30T03:07:41.209Z,2026-11-30,2026,51.8675,176.8881,10,7.4,7.4,mww,"274 km ESE of Attu Station, Alaska",reviewed
 us6000uei4,2026-11-30T13:35:59.722Z,2026-11-30,2026,16.4652,-93.6344,127,6.8,6.8,mww,"3 km S of Nueva Palestina, Mexico",reviewed
 us6000ufsm,2026-12-04T22:15:57.511Z,2026-12-04,2026,-21.877,-179.6487,571,6.4,6.4,mww,Fiji region,reviewed
